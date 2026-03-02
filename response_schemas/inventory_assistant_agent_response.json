@@ -1,0 +1,86 @@
+{
+  "agent_name": "Inventory Assistant Agent",
+  "agent_id": "69a581a191a64f9e9758fb63",
+  "description": "Answers pharmacist queries about stock levels, expiry tracking, and reorder recommendations by querying connected inventory data. Provides structured analysis, flags critical items, and generates reorder suggestions based on thresholds and consumption patterns.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "message": "string",
+      "medications": [
+        {
+          "name": "string",
+          "category": "string",
+          "quantity": "number",
+          "reorderLevel": "number",
+          "expiryDate": "string",
+          "status": "string",
+          "batchNumber": "string"
+        }
+      ],
+      "alerts": [
+        {
+          "medication": "string",
+          "alertType": "string",
+          "severity": "string",
+          "message": "string"
+        }
+      ],
+      "reorderSuggestions": [
+        {
+          "medication": "string",
+          "currentQuantity": "number",
+          "reorderLevel": "number",
+          "suggestedQuantity": "number",
+          "supplier": "string"
+        }
+      ],
+      "summary": {
+        "totalItems": "number",
+        "lowStockCount": "number",
+        "expiringCount": "number",
+        "healthyCount": "number"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "message": "Human-readable summary of the response to the pharmacist query",
+      "medications": [
+        {
+          "name": "Name of the medication",
+          "category": "Category such as Antibiotics, Analgesics, Cardiovascular, Respiratory, Gastrointestinal, Endocrine, Dermatological, Neurological, Vitamins and Supplements, or Other",
+          "quantity": 0,
+          "reorderLevel": 0,
+          "expiryDate": "Expiry date in YYYY-MM-DD format",
+          "status": "Stock status: in_stock, low_stock, or out_of_stock",
+          "batchNumber": "Batch number for traceability"
+        }
+      ],
+      "alerts": [
+        {
+          "medication": "Name of the medication triggering the alert",
+          "alertType": "Type of alert: low_stock, expiring_soon, or expired",
+          "severity": "Severity level: critical, warning, or info",
+          "message": "Descriptive message explaining the alert"
+        }
+      ],
+      "reorderSuggestions": [
+        {
+          "medication": "Name of the medication to reorder",
+          "currentQuantity": 0,
+          "reorderLevel": 0,
+          "suggestedQuantity": 0,
+          "supplier": "Preferred supplier name or Unknown"
+        }
+      ],
+      "summary": {
+        "totalItems": 0,
+        "lowStockCount": 0,
+        "expiringCount": 0,
+        "healthyCount": 0
+      }
+    }
+  }
+}

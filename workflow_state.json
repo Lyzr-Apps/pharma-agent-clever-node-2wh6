@@ -1,0 +1,19 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a581a191a64f9e9758fb63",
+      "name": "Inventory Assistant Agent",
+      "description": "Answers pharmacist queries about stock levels, expiry tracking, and reorder recommendations by querying connected inventory data. Provides structured analysis, flags critical items, and generates reorder suggestions based on thresholds and consumption patterns.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Pharmacist Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "inventory_assistant_agent",
+      "type": "Agent",
+      "label": "Inventory Assistant Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Inventory Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "inventory_assistant_agent"
+    },
+    {
+      "source": "inventory_assistant_agent",
+      "target": "output_node"
+    }
+  ]
+}
